@@ -1,6 +1,6 @@
 {
     "id": "neoforge_installer",
-    "version": "1.1.0",
+    "version": "1.1.1",
     "author": "tom",
     "name": "neoforge_installer",
     "dependencies": [
@@ -12,5 +12,5 @@
     "minCliVersion": "2.3.0",
     "operatingSystems": [],
     "architectures": [],
-    "description": "Installs NeoForge servers, with NeoForge's versions read from its Maven repository"
+    "description": "Removed extra curl close"
 }
